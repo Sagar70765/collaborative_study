@@ -1,0 +1,10 @@
+{
+  "name": "Collaborative Study CRUD App",
+  "lockfileVersion": 3,
+  "requires": true,
+  "packages": {
+    "": {
+      "name": "Collaborative Study CRUD App"
+    }
+  }
+}
